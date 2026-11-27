@@ -1,8 +1,12 @@
 Hey there 👋
+
 🤖 Currently exploring AI tools, experimenting with creative coding, and building things with Python and IoT.
+
 🌱 Just following curiosity, experimenting with new tech, and seeing what I can make.
 🛠️ I enjoy tinkering with code, exploring new technologies, and building random projects just to see what happens.
+
 👯 Always open to collaborating on cool AI, Python, mobile, and IoT projects.
+
 💡 Always curious, always experimenting, always building something.
 <!--
 **Mw1twa/Mw1twa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
